@@ -2,8 +2,8 @@
 
 # Byeongjoo Hwang
 
-Founder and infrastructure engineer.
-I build IoT products and run the servers behind them.
+Co-founder and engineer.
+I build voice and IoT products and run the servers behind them.
 
 <sub>ICT Convergence × Computer Science, Hanyang ERICA · ROKAF network systems operator, discharged 2026.07</sub>
 
@@ -19,12 +19,23 @@ I build IoT products and run the servers behind them.
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Garden with Couch** | An IoT plant object and **Braki**, the app that reads it. Most plant apps run on a timer and tell you to water every seven days; Braki works from what the pot actually reports, so the advice changes with the plant instead of the calendar. I own the product direction and everything server-side. MVP shipped to Android and web. | Expo · React Native · Supabase · Postgres · TypeScript |
+| **[Prezl](https://prezl.app)** | A presentation prompter that follows your voice. Speak and the script keeps your place, through pauses and ad-libs, so your eyes stay on the room. Patent pending in Korea. I lead the speech-following engine, the web app, the servers, and releases. | TypeScript · React · Cloudflare Pages · D1 · Web Speech API |
+| **Therapy Planet** | An IoT plant pot and the app that reads it. Most plant apps run on a timer and tell you to water every seven days; Therapy Planet works from what the pot actually reports, so the advice changes with the plant instead of the calendar. I own the product direction and everything server-side. MVP shipped to Android and web, first sales in December 2026. | Expo · React Native · Supabase · Postgres · TypeScript |
 | **Root Simulator** | A physics simulator for air-pruning pot geometry. Roots stop growing when a tip hits dry air, which pushes the plant to branch instead — so where you put the hollows inside a pot decides how much root surface you end up with. This runs a genetic search over those placements and scores each layout, which means design candidates get eliminated by computation instead of by molding and growing a plant for months. | Python · NumPy · SciPy |
 | **hyend.kr** | Server maintainer for Hanyang ERICA's HY-END web service. Real users on the other end, so uptime is not a hypothetical. Took over an existing deployment and documented the handover state first, which makes before-and-after measurable rather than a claim. | AWS EC2 · Docker · GitHub Actions |
 | **[Meta Ads Deathmatch](https://github.com/eoieiie/meta-ads-mcp)** | A read-only MCP server that scores live Instagram ad creatives against each other — oldest active ad as champion, newest as challenger — on cost-per-profile-visit and two other ratios I defined. Posts the verdict to Slack. It decides where our own ad budget goes, so the metric had to survive contact with real spend. | TypeScript · MCP · Meta Graph API |
 | **Iroun** | Co-founded during military service and led as CEO. Hygiene-verified fulfillment for secondhand baby gear — the platform collects, sanitizes, measures, and ships, rather than leaving hygiene to the seller's word. Built the operational and infrastructure side. | Infrastructure · ops |
-| **[Domado HWP Viewer](https://github.com/eoieiie/domado-hwp-viewer)** | A native macOS reader for HWP, Korea's dominant document format, which has no decent viewer outside the official Windows app. Open source, 4,000+ lines of Swift, actively maintained. | Swift · SwiftPM |
+| **[Domado HWP Viewer](https://github.com/eoieiie/domado-hwp-viewer)** | A native macOS reader for HWP, Korea's dominant document format, which has no decent viewer outside the official Windows app. Open source, pure Swift with no external dependencies. | Swift · SwiftPM |
+
+## Recent builds
+
+| Project | What it is |
+|---|---|
+| **[BapBTI](https://babti.expo.app)** | A group meal picker. Dishes that someone at the table can't eat get flagged without anyone having to say it again, and a vote plus a roulette makes the call. Led a 4-person course team; live on the Korean App Store. |
+| **[Crossbones](https://github.com/eoieiie/crossbones)** | When every teammate has an AI, Crossbones checks what crosses between them, and nothing leaves the team without a human's approval. Open source, with a [live demo](https://crossbones-duo-relay.vercel.app). Kiroween · SLAY HACKS |
+| **[Countersign](https://devpost.com/software/countersign-your-agent-drafts-you-sign)** | Before a Rovo agent sends a Jira handoff, Countersign shows you each person's exact copy, line by line, and you sign it. Codegeist 2026 |
+| **[PrintPing](https://github.com/eoieiie/PrintPing)** | A Lens for Snap Spectacles. In a room full of 3D printers, only the one that needs you lights up, with the next step on the printer itself. Learn AR with SPECS |
+| **[Rosette](https://devpost.com/software/rosette-3stjl6)** | A daily gear-and-pen puzzle for Reddit: find the wheel and pen hole that drew today's pattern in five draws. Players design Sunday's puzzle. Reddit's Game of the Day Hackathon |
 
 ## Stack
 
@@ -34,6 +45,7 @@ I build IoT products and run the servers behind them.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -65,9 +77,13 @@ I build IoT products and run the servers behind them.
 
 ## Recognition
 
-**Presidential Award, Korea Tourism Organization** — for [island-trip-app](https://github.com/eoieiie/island-trip-app), a travel app for Korea's islands. Judged by a public agency rather than a campus panel.
+**Top Excellence Award, 2026 SW·ICT·AI Conference** — Hanyang ERICA, for Prezl.
 
-**7th ROKAF Startup Competition, Encouragement Award** (Personnel Chief) — 337 teams, 1,160 participants.
+**Startup Excellence Award, 2026 SW Startup Best Practices** — Hanyang ERICA SW-Centered University Program, for Therapy Planet.
+
+**Korea Tourism Organization President's Award, 2024 Tourism Data Contest** — for [island-trip-app](https://github.com/eoieiie/island-trip-app), a travel app for Korea's islands. Judged by a public agency rather than a campus panel.
+
+**ROKAF Deputy Chief of Staff for Personnel Award, 7th ROKAF Startup Competition** — 337 teams, 1,160 participants.
 
 **2026 National Defense Startup Competition** — advanced to the final 30 teams.
 
@@ -85,6 +101,7 @@ I build IoT products and run the servers behind them.
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/byeongjoo-hwang/)
 [![Blog](https://img.shields.io/badge/Tistory-EA4B34?style=for-the-badge&logo=tistory&logoColor=white)](https://yellowsickmedicine.tistory.com)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:turkiyecivciv31@gmail.com)
 
